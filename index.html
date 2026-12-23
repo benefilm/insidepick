@@ -4,215 +4,184 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>인사이드픽 | InsidePick</title>
-  <meta name="description" content="인사이드픽(@inside__j) — 카메라·드론 신제품 & 루머 빠른 정리 · 스펙 비교부터 실사용 가성비 아이템까지">
-  <meta name="theme-color" content="#0d1117">
+  <meta name="description" content="인사이드픽(@inside__j) 추천 촬영 장비 링크 모음">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="인사이드픽 | InsidePick">
-  <meta property="og:description" content="카메라·드론 신제품 & 루머 빠른 정리 · 스펙 비교부터 실사용 가성비 아이템까지">
+  <meta property="og:description" content="카메라·드론 신제품 정리와 추천 장비 링크">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://benefilm.github.io/insidepick/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d1117'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='800' text-anchor='middle' fill='%23ffffff'%3EIP%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111111'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='800' text-anchor='middle' fill='%23ffffff'%3EIP%3C/text%3E%3C/svg%3E">
   <style>
     :root {
-      --bg: #0b0f14;
-      --bg-soft: #11161d;
-      --card: #151b24;
-      --card-hover: #1b2330;
-      --line: #232c3a;
-      --text: #f2f5f9;
-      --muted: #98a4b5;
-      --accent: #4f8cff;
-      --accent-2: #7c5cff;
-      --warm: #ffb347;
-      --radius: 18px;
+      --bg: #ffffff;
+      --surface: #f7f7f8;
+      --line: #e5e7eb;
+      --text: #111827;
+      --muted: #6b7280;
     }
     * { box-sizing: border-box; }
     html, body { margin: 0; padding: 0; }
     body {
       min-height: 100vh;
-      background:
-        radial-gradient(900px 500px at 50% -120px, rgba(79, 140, 255, .22), transparent 70%),
-        radial-gradient(700px 420px at 110% 15%, rgba(124, 92, 255, .14), transparent 70%),
-        var(--bg);
+      background: var(--bg);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard",
         "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
-      line-height: 1.5;
+      line-height: 1.4;
       -webkit-font-smoothing: antialiased;
       word-break: keep-all;
     }
     .wrap {
       width: 100%;
-      max-width: 480px;
+      max-width: 520px;
       margin: 0 auto;
-      padding: 44px 20px 36px;
+      padding: 40px 18px 40px;
     }
     /* Header */
-    header { text-align: center; margin-bottom: 30px; }
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
     .avatar {
-      width: 84px;
-      height: 84px;
-      margin: 0 auto 16px;
-      border-radius: 28px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      width: 68px;
+      height: 68px;
+      margin: 0 auto 12px;
+      border-radius: 50%;
+      background: #111111;
+      color: #ffffff;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 30px;
+      font-size: 23px;
       font-weight: 800;
       letter-spacing: -0.5px;
-      color: #fff;
-      box-shadow: 0 12px 30px rgba(79, 140, 255, .28);
     }
     h1 {
-      margin: 0 0 4px;
-      font-size: 24px;
+      margin: 0 0 2px;
+      font-size: 21px;
       font-weight: 800;
-      letter-spacing: -0.4px;
+      letter-spacing: -0.3px;
     }
     .handle {
       display: inline-block;
-      margin: 0 0 10px;
-      color: var(--accent);
-      font-size: 15px;
-      font-weight: 600;
+      margin: 0 0 8px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 500;
       text-decoration: none;
     }
     .tagline {
       margin: 0;
       color: var(--muted);
-      font-size: 14px;
-      line-height: 1.65;
+      font-size: 13.5px;
     }
-    /* Section */
-    section { margin-top: 26px; }
-    .section-title {
-      display: flex;
-      align-items: center;
+    /* Channel pills */
+    .channels {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
       gap: 8px;
-      margin: 0 0 12px 4px;
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      color: var(--muted);
+      margin-bottom: 28px;
     }
-    /* Link buttons */
-    .links { display: flex; flex-direction: column; gap: 12px; }
-    .link-card {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      padding: 16px 18px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      color: var(--text);
-      text-decoration: none;
-      transition: transform .15s ease, background .15s ease, border-color .15s ease;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .link-card:hover, .link-card:focus-visible {
-      background: var(--card-hover);
-      border-color: #34435a;
-      transform: translateY(-1px);
-    }
-    .link-card:active { transform: scale(.99); }
-    .icon {
-      flex: 0 0 auto;
-      width: 42px;
-      height: 42px;
-      border-radius: 13px;
+    .channel-btn {
       display: flex;
       align-items: center;
       justify-content: center;
-      background: var(--bg-soft);
+      gap: 6px;
+      height: 42px;
+      background: var(--bg);
       border: 1px solid var(--line);
-    }
-    .icon svg { width: 22px; height: 22px; display: block; }
-    .link-text { flex: 1 1 auto; min-width: 0; }
-    .link-title { display: block; font-size: 15.5px; font-weight: 700; }
-    .link-sub { display: block; margin-top: 2px; font-size: 12.5px; color: var(--muted); }
-    .chev { flex: 0 0 auto; color: var(--muted); width: 18px; height: 18px; }
-    /* Affiliate card */
-    .gear-card {
-      display: block;
-      position: relative;
-      padding: 18px 18px 16px;
-      background: linear-gradient(180deg, #18202c, #131922);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      overflow: hidden;
-      color: inherit;
+      border-radius: 10px;
+      color: var(--text);
+      font-size: 13.5px;
+      font-weight: 600;
       text-decoration: none;
-      transition: transform .15s ease, border-color .15s ease, background .15s ease;
       -webkit-tap-highlight-color: transparent;
     }
-    a.gear-card:hover, a.gear-card:focus-visible {
-      border-color: #34435a;
-      background: linear-gradient(180deg, #1c2532, #151c26);
-      transform: translateY(-1px);
+    .channel-btn:active {
+      background: var(--surface);
     }
-    a.gear-card:active { transform: scale(.99); }
-    .gear-card::before {
-      content: "";
-      position: absolute;
-      inset: 0 auto auto 0;
-      width: 100%;
-      height: 3px;
-      background: linear-gradient(90deg, var(--accent), var(--accent-2), var(--warm));
+    .channel-btn svg {
+      width: 17px;
+      height: 17px;
+      flex: 0 0 auto;
     }
-    .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      padding: 3px 9px;
-      border-radius: 999px;
-      font-size: 11px;
+    /* Section header */
+    .section-title {
+      margin: 0 0 12px 2px;
+      font-size: 15px;
       font-weight: 700;
-      letter-spacing: .02em;
+      color: var(--text);
     }
-    .badge-live { background: rgba(71, 214, 133, .14); color: #7fe0a8; border: 1px solid rgba(71, 214, 133, .32); }
-    .badge-affiliate { background: rgba(79, 140, 255, .14); color: #9cc0ff; border: 1px solid rgba(79, 140, 255, .32); }
-    .gear-title { margin: 0 0 6px; font-size: 16px; font-weight: 800; line-height: 1.42; }
-    .gear-desc { margin: 0 0 14px; font-size: 13px; color: var(--muted); line-height: 1.6; }
-    .gear-foot {
+    /* Product grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px 12px;
+    }
+    .product-card {
+      display: flex;
+      flex-direction: column;
+      color: inherit;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .product-card:active .thumb {
+      opacity: 0.85;
+    }
+    .thumb {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: #ffffff;
+      overflow: hidden;
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding-top: 12px;
-      border-top: 1px dashed var(--line);
+      justify-content: center;
+      margin-bottom: 8px;
     }
-    .gear-time { font-size: 12.5px; font-weight: 600; color: var(--warm); }
-    .gear-status {
-      flex: 0 0 auto;
-      padding: 7px 12px;
-      border-radius: 999px;
-      background: rgba(79, 140, 255, .16);
-      border: 1px solid rgba(79, 140, 255, .45);
-      color: #cfe0ff;
-      font-size: 12px;
-      font-weight: 700;
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .thumb img.contain {
+      object-fit: contain;
+      padding: 10px;
+      background: #ffffff;
+    }
+    .thumb img.cover {
+      object-fit: cover;
+    }
+    .product-name {
+      margin: 0;
+      padding: 0 2px;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.38;
+      color: var(--text);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
     }
     /* Footer */
     footer {
-      margin-top: 34px;
-      padding-top: 20px;
+      margin-top: 36px;
+      padding-top: 18px;
       border-top: 1px solid var(--line);
       text-align: center;
     }
     .disclosure {
-      margin: 0 0 12px;
+      margin: 0 0 6px;
       font-size: 11.5px;
-      line-height: 1.7;
-      color: #7f8b9d;
+      color: var(--muted);
+      line-height: 1.5;
     }
-    .copy { margin: 0; font-size: 11px; color: #5d6878; }
-    @media (min-width: 520px) {
-      .wrap { padding-top: 56px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .link-card, .gear-card { transition: none; }
+    .copy {
+      margin: 0;
+      font-size: 11px;
+      color: #9ca3af;
     }
   </style>
 </head>
@@ -222,99 +191,62 @@
       <div class="avatar" aria-hidden="true">IP</div>
       <h1>인사이드픽</h1>
       <a class="handle" href="https://www.instagram.com/inside__j/" target="_blank" rel="noopener noreferrer">@inside__j</a>
-      <p class="tagline">카메라·드론 신제품 &amp; 루머 빠른 정리<br>스펙 비교부터 실사용 가성비 아이템까지</p>
+      <p class="tagline">카메라·드론 정리 &amp; 추천 촬영 장비</p>
     </header>
 
+    <div class="channels">
+      <a class="channel-btn" href="https://www.threads.com/@inside__j" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 21c-4.97 0-9-3.8-9-9s4.03-9 9-9 9 3.8 9 9c0 2.2-1.7 3.8-3.6 3.8-1.1 0-1.9-.6-2.1-1.6"/>
+          <path d="M12 16.2c-2.1 0-3.7-1.2-3.7-3.1 0-1.7 1.4-2.8 3.4-2.8 2.1 0 3.3 1.1 3.3 3v1.7c0 .8.4 1.2 1 1.2"/>
+          <path d="M12 12.6c-1 0-1.7.3-1.7 1 0 .6.5.9 1.2.9 1 0 2.2-.6 2.2-1.7"/>
+        </svg>
+        Threads
+      </a>
+      <a class="channel-btn" href="https://www.youtube.com/@Bene_Film/shorts" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="#e11d48" aria-hidden="true">
+          <path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5A2.7 2.7 0 0 0 2.4 7.2 28.5 28.5 0 0 0 2 12a28.5 28.5 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9A28.5 28.5 0 0 0 22 12a28.5 28.5 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/>
+        </svg>
+        YouTube Shorts
+      </a>
+    </div>
+
     <main>
-      <section aria-labelledby="channels-title">
-        <h2 class="section-title" id="channels-title">채널</h2>
-        <div class="links">
-          <a class="link-card" href="https://www.threads.com/@inside__j" target="_blank" rel="noopener noreferrer">
-            <span class="icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="#f2f5f9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 21c-4.97 0-9-3.8-9-9s4.03-9 9-9 9 3.8 9 9c0 2.2-1.7 3.8-3.6 3.8-1.1 0-1.9-.6-2.1-1.6"/>
-                <path d="M12 16.2c-2.1 0-3.7-1.2-3.7-3.1 0-1.7 1.4-2.8 3.4-2.8 2.1 0 3.3 1.1 3.3 3v1.7c0 .8.4 1.2 1 1.2"/>
-                <path d="M12 12.6c-1 0-1.7.3-1.7 1 0 .6.5.9 1.2.9 1 0 2.2-.6 2.2-1.7"/>
-              </svg>
-            </span>
-            <span class="link-text">
-              <span class="link-title">Threads (@inside__j)</span>
-              <span class="link-sub">신제품·루머 속보와 제휴 아이템 정리</span>
-            </span>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-          </a>
+      <h2 class="section-title">추천 장비</h2>
+      <div class="product-grid">
+        <a class="product-card" href="https://link.coupang.com/a/jIrhVA4L2y" target="_blank" rel="noopener noreferrer sponsored">
+          <div class="thumb">
+            <img class="contain" src="images/t7-shield.jpg" alt="삼성전자 포터블 SSD T7 Shield 2TB 블랙" loading="eager">
+          </div>
+          <p class="product-name">삼성 T7 Shield 2TB</p>
+        </a>
 
-          <a class="link-card" href="https://www.youtube.com/@Bene_Film/shorts" target="_blank" rel="noopener noreferrer">
-            <span class="icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="#ff4d4f">
-                <path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5A2.7 2.7 0 0 0 2.4 7.2 28.5 28.5 0 0 0 2 12a28.5 28.5 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9A28.5 28.5 0 0 0 22 12a28.5 28.5 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/>
-              </svg>
-            </span>
-            <span class="link-text">
-              <span class="link-title">YouTube 쇼츠 (@Bene_Film)</span>
-              <span class="link-sub">카메라·드론·액세서리 짧은 비교 영상</span>
-            </span>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-          </a>
-        </div>
-      </section>
+        <a class="product-card" href="https://link.coupang.com/a/jIrDTum4vk" target="_blank" rel="noopener noreferrer sponsored">
+          <div class="thumb">
+            <img class="contain" src="images/smallrig-vb50.jpg" alt="스몰리그 VB50 미니 V마운트 배터리 50Wh" loading="eager">
+          </div>
+          <p class="product-name">스몰리그 VB50 50Wh</p>
+        </a>
 
-      <section aria-labelledby="gear-title">
-        <h2 class="section-title" id="gear-title">추천 장비 · 제휴 링크</h2>
-        <a class="gear-card" href="https://link.coupang.com/a/jIrhVA4L2y" target="_blank" rel="noopener noreferrer sponsored">
-          <div class="badges">
-            <span class="badge badge-affiliate">제휴 링크</span>
-            <span class="badge badge-live">구매 가능</span>
+        <a class="product-card" href="https://link.coupang.com/a/jIrOWFG7xs" target="_blank" rel="noopener noreferrer sponsored">
+          <div class="thumb">
+            <img class="cover" src="images/kf-nd-1.jpg" alt="K&amp;F Nano-X TRUE COLOR 가변 ND 필터 67mm" loading="eager">
           </div>
-          <h3 class="gear-title">삼성 T7 Shield 2TB 포터블 SSD (블랙, MU-PE2T0S/WW)</h3>
-          <p class="gear-desc">USB 3.2 Gen 2 읽기 최대 1,050MB/s·쓰기 1,000MB/s, 98g·IP65 방수·3m 낙하. 256GB 백업이 4분대면 끝나는 카메라 가방용 2TB 외장 SSD.</p>
-          <div class="gear-foot">
-            <span class="gear-time">쿠팡 파트너스 제휴 링크</span>
-            <span class="gear-status">쿠팡에서 보기 →</span>
-          </div>
+          <p class="product-name">K&amp;F 가변 ND 67mm</p>
         </a>
-        <a class="gear-card" href="https://link.coupang.com/a/jIrDTum4vk" target="_blank" rel="noopener noreferrer sponsored">
-          <div class="badges">
-            <span class="badge badge-affiliate">제휴 링크</span>
-            <span class="badge badge-live">구매 가능</span>
+
+        <a class="product-card" href="https://link.coupang.com/a/jDwh8cATtI" target="_blank" rel="noopener noreferrer sponsored">
+          <div class="thumb">
+            <img class="cover" src="images/gan-charger.png" alt="UGREEN 100W GaN 3포트 고속 충전기" loading="eager">
           </div>
-          <h3 class="gear-title">스몰리그 VB50 미니 V마운트 배터리 50Wh (3579B, 블랙)</h3>
-          <p class="gear-desc">50Wh·330g·107×73×34mm 초소형 V마운트. USB-C 양방향 45W PD·D-Tap·DC 8V/12V에 OLED 상태창까지 — 짐벌·핸드헬드 세팅용.</p>
-          <div class="gear-foot">
-            <span class="gear-time">쿠팡 파트너스 제휴 링크</span>
-            <span class="gear-status">쿠팡에서 보기 →</span>
-          </div>
+          <p class="product-name">UGREEN 100W GaN</p>
         </a>
-        <a class="gear-card" href="https://link.coupang.com/a/jIrOWFG7xs" target="_blank" rel="noopener noreferrer sponsored">
-          <div class="badges">
-            <span class="badge badge-affiliate">제휴 링크</span>
-            <span class="badge badge-live">구매 가능</span>
-          </div>
-          <h3 class="gear-title">K&amp;F Concept Nano-X TRUE COLOR 가변 ND 필터 (ND2-ND32, 1~5스톱, 67mm)</h3>
-          <p class="gear-desc">링 한 번 돌리는 1~5스톱 가변 ND. 28층 나노 코팅·X자 크로스 억제 설계로 대낮 야외에서도 셔터 스피드 1/50초와 심도를 지켜주는 Nano-X True Color 라인.</p>
-          <div class="gear-foot">
-            <span class="gear-time">쿠팡 파트너스 제휴 링크</span>
-            <span class="gear-status">쿠팡에서 보기 →</span>
-          </div>
-        </a>
-        <a class="gear-card" href="https://link.coupang.com/a/jDwh8cATtI" target="_blank" rel="noopener noreferrer sponsored">
-          <div class="badges">
-            <span class="badge badge-affiliate">제휴 링크</span>
-            <span class="badge badge-live">구매 가능</span>
-          </div>
-          <h3 class="gear-title">UGREEN 100W GaN 3포트 고속 충전기</h3>
-          <p class="gear-desc">Nexode Pro 100W · 3포트 동시 충전(C1+C2 65W+30W)으로 카메라 바디·노트북·스마트폰을 한 번에. 외부 촬영 가방 무게 줄이는 100W 멀티 충전기.</p>
-          <div class="gear-foot">
-            <span class="gear-time">쿠팡 파트너스 제휴 링크</span>
-            <span class="gear-status">쿠팡에서 보기 →</span>
-          </div>
-        </a>
-      </section>
+      </div>
     </main>
 
     <footer>
-      <p class="disclosure">일부 링크에는 쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받는 제휴 링크가 포함될 수 있습니다.</p>
-      <p class="copy">© 2026 InsidePick · @inside__j</p>
+      <p class="disclosure">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <p class="copy">© 인사이드픽</p>
     </footer>
   </div>
 </body>
