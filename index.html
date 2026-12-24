@@ -150,33 +150,39 @@
       font-weight: 700;
       color: var(--text);
     }
-    /* Product grid */
+    /* Product list (compact row matching guide button) */
     .product-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
     }
     .product-card {
       display: flex;
-      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      padding: 8px 14px 8px 8px;
+      min-height: 64px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      border-radius: 12px;
       color: inherit;
       text-decoration: none;
       -webkit-tap-highlight-color: transparent;
     }
-    .product-card:active .thumb {
-      opacity: 0.85;
+    .product-card:active {
+      background: var(--surface);
     }
     .thumb {
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      border-radius: 12px;
+      width: 48px;
+      height: 48px;
+      flex: 0 0 48px;
+      border-radius: 8px;
       border: 1px solid var(--line);
       background: #ffffff;
       overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 8px;
     }
     .thumb img {
       width: 100%;
@@ -185,23 +191,29 @@
     }
     .thumb img.contain {
       object-fit: contain;
-      padding: 10px;
+      padding: 3px;
       background: #ffffff;
     }
     .thumb img.cover {
       object-fit: cover;
     }
     .product-name {
+      flex: 1 1 auto;
+      min-width: 0;
       margin: 0;
-      padding: 0 2px;
-      font-size: 14px;
-      font-weight: 600;
-      line-height: 1.38;
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.3;
       color: var(--text);
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
+      white-space: nowrap;
       overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .product-arrow {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--muted);
+      flex: 0 0 auto;
     }
     /* Footer */
     footer {
@@ -265,6 +277,7 @@
             <img class="contain" src="images/t7-shield.jpg" alt="삼성전자 포터블 SSD T7 Shield 2TB 블랙" loading="eager">
           </div>
           <p class="product-name">삼성 T7 Shield 2TB</p>
+          <span class="product-arrow" aria-hidden="true">↗</span>
         </a>
 
         <a class="product-card" href="https://link.coupang.com/a/jIrDTum4vk" target="_blank" rel="noopener noreferrer sponsored">
@@ -272,6 +285,7 @@
             <img class="contain" src="images/smallrig-vb50.jpg" alt="스몰리그 VB50 미니 V마운트 배터리 50Wh" loading="eager">
           </div>
           <p class="product-name">스몰리그 VB50 50Wh</p>
+          <span class="product-arrow" aria-hidden="true">↗</span>
         </a>
 
         <a class="product-card" href="https://link.coupang.com/a/jIrOWFG7xs" target="_blank" rel="noopener noreferrer sponsored">
@@ -279,6 +293,7 @@
             <img class="cover" src="images/kf-nd-1.jpg" alt="K&amp;F Nano-X TRUE COLOR 가변 ND 필터 67mm" loading="eager">
           </div>
           <p class="product-name">K&amp;F 가변 ND 67mm</p>
+          <span class="product-arrow" aria-hidden="true">↗</span>
         </a>
 
         <a class="product-card" href="https://link.coupang.com/a/jDwh8cATtI" target="_blank" rel="noopener noreferrer sponsored">
@@ -286,6 +301,7 @@
             <img class="cover" src="images/gan-charger.png" alt="UGREEN 100W GaN 3포트 고속 충전기" loading="eager">
           </div>
           <p class="product-name">UGREEN 100W GaN</p>
+          <span class="product-arrow" aria-hidden="true">↗</span>
         </a>
       </div>
     </main>
