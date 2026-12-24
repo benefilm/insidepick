@@ -105,6 +105,44 @@
       height: 17px;
       flex: 0 0 auto;
     }
+    /* Featured guide link */
+    .guide-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      background: #111827;
+      color: #ffffff;
+      border-radius: 12px;
+      text-decoration: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .guide-btn:active {
+      opacity: 0.88;
+    }
+    .guide-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+    .guide-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .guide-sub {
+      font-size: 12px;
+      color: #d1d5db;
+      line-height: 1.3;
+    }
+    .guide-arrow {
+      font-size: 17px;
+      font-weight: 600;
+      flex: 0 0 auto;
+    }
     /* Section header */
     .section-title {
       margin: 0 0 12px 2px;
@@ -211,6 +249,14 @@
       </a>
     </div>
 
+    <a class="guide-btn" href="https://creator-cost-guide-kr.russetbrioche10.chatgpt.site/" target="_blank" rel="noopener noreferrer sponsored">
+      <div class="guide-text">
+        <span class="guide-title">Artlist · AI 영상 제작비 계산기</span>
+        <span class="guide-sub">요금 비교 &amp; 연간 구독 2개월 추가 혜택</span>
+      </div>
+      <span class="guide-arrow" aria-hidden="true">↗</span>
+    </a>
+
     <main>
       <h2 class="section-title">추천 장비</h2>
       <div class="product-grid">
@@ -245,7 +291,7 @@
     </main>
 
     <footer>
-      <p class="disclosure">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <p class="disclosure">이 페이지에는 쿠팡 파트너스 및 Artlist 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
       <p class="copy">© 인사이드픽</p>
     </footer>
   </div>
