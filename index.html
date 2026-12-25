@@ -411,7 +411,7 @@
     <main>
       <div class="section-head">
         <h2 class="section-title" id="gear-title">추천 장비</h2>
-        <span class="section-meta" id="resultMeta" aria-live="polite">최신 번호순 · 총 5개</span>
+        <span class="section-meta" id="resultMeta" aria-live="polite">번호순 · 총 5개</span>
       </div>
 
       <div class="search-box" role="search">
@@ -430,38 +430,17 @@
       <!--
         번호 규칙 (고정 번호 — 절대 밀리지 않음)
         · 가장 오래된 제품 = 001, 새 제품은 다음 번호로 올린다 (현재 마지막 005 → 다음 006).
-        · 화면에는 최신 번호가 위로 오도록 내림차순(005, 004, 003 ...)으로 둔다.
-        · 새 제품 카드: product-grid 맨 위에 넣고, data-no="006" / data-keywords="한글·영문 검색어"를 반드시 적는다.
+        · 화면에는 번호가 1번부터 올라가도록 오름차순(001, 002, 003 ...)으로 둔다.
+        · 새 제품 카드: product-grid 맨 아래에 넣고, data-no="006" / data-keywords="한글·영문 검색어"를 반드시 적는다.
         · 제휴 상품 링크(href)와 푸터의 제휴 고지는 그대로 둔다.
       -->
       <div class="product-grid" id="productGrid">
-        <a class="product-card" data-no="005" data-keywords="hollyland lark m2 combo wireless microphone 홀리랜드 라크 라크m2 무선마이크 마이크 핀마이크 라발리에 9g 카메라 마이크" href="https://link.coupang.com/a/jLSPFO6n80" target="_blank" rel="noopener noreferrer sponsored">
-          <span class="num-badge">005</span>
+        <a class="product-card" data-no="001" data-keywords="ugreen 유그린 100w gan nexode pro 고속 충전기 3포트 충전기 충전" href="https://link.coupang.com/a/jDwh8cATtI" target="_blank" rel="noopener noreferrer sponsored">
+          <span class="num-badge">001</span>
           <div class="thumb">
-            <img class="contain" src="https://thumbnail.coupangcdn.com/thumbnails/remote/490x490ex/image/vendor_inventory/cb92/0cb7443bc649b411cade6844c88a3c94e0aac33720048c1288417a3dae8f.jpg" alt="홀리랜드 라크 M2 콤보 무선마이크" loading="eager">
+            <img class="cover" src="images/gan-charger.png" alt="UGREEN 100W GaN 3포트 고속 충전기" loading="eager">
           </div>
-          <div class="product-info">
-            <p class="product-name">홀리랜드 라크 M2 콤보 무선마이크</p>
-            <p class="product-desc">9g 초소형 · 10시간 · 카메라/폰 콤보 (로켓배송 155,000원대)</p>
-          </div>
-          <span class="product-arrow" aria-hidden="true">↗</span>
-        </a>
-
-        <a class="product-card" data-no="004" data-keywords="k&amp;f concept kf knf nano-x true color 가변 nd 필터 nd2-nd32 67mm 카메라 렌즈 필터" href="https://link.coupang.com/a/jIrOWFG7xs" target="_blank" rel="noopener noreferrer sponsored">
-          <span class="num-badge">004</span>
-          <div class="thumb">
-            <img class="cover" src="images/kf-nd-1.jpg" alt="K&amp;F Nano-X TRUE COLOR 가변 ND 필터 67mm" loading="eager">
-          </div>
-          <p class="product-name">K&amp;F 가변 ND 67mm</p>
-          <span class="product-arrow" aria-hidden="true">↗</span>
-        </a>
-
-        <a class="product-card" data-no="003" data-keywords="smallrig 스몰리그 vb50 v마운트 브이마운트 v mount 미니 v마운트 배터리 50wh 330g" href="https://link.coupang.com/a/jIrDTum4vk" target="_blank" rel="noopener noreferrer sponsored">
-          <span class="num-badge">003</span>
-          <div class="thumb">
-            <img class="contain" src="images/smallrig-vb50.jpg" alt="스몰리그 VB50 미니 V마운트 배터리 50Wh" loading="eager">
-          </div>
-          <p class="product-name">스몰리그 VB50 50Wh</p>
+          <p class="product-name">UGREEN 100W GaN</p>
           <span class="product-arrow" aria-hidden="true">↗</span>
         </a>
 
@@ -474,12 +453,33 @@
           <span class="product-arrow" aria-hidden="true">↗</span>
         </a>
 
-        <a class="product-card" data-no="001" data-keywords="ugreen 유그린 100w gan nexode pro 고속 충전기 3포트 충전기 충전" href="https://link.coupang.com/a/jDwh8cATtI" target="_blank" rel="noopener noreferrer sponsored">
-          <span class="num-badge">001</span>
+        <a class="product-card" data-no="003" data-keywords="smallrig 스몰리그 vb50 v마운트 브이마운트 v mount 미니 v마운트 배터리 50wh 330g" href="https://link.coupang.com/a/jIrDTum4vk" target="_blank" rel="noopener noreferrer sponsored">
+          <span class="num-badge">003</span>
           <div class="thumb">
-            <img class="cover" src="images/gan-charger.png" alt="UGREEN 100W GaN 3포트 고속 충전기" loading="eager">
+            <img class="contain" src="images/smallrig-vb50.jpg" alt="스몰리그 VB50 미니 V마운트 배터리 50Wh" loading="eager">
           </div>
-          <p class="product-name">UGREEN 100W GaN</p>
+          <p class="product-name">스몰리그 VB50 50Wh</p>
+          <span class="product-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="product-card" data-no="004" data-keywords="k&amp;f concept kf knf nano-x true color 가변 nd 필터 nd2-nd32 67mm 카메라 렌즈 필터" href="https://link.coupang.com/a/jIrOWFG7xs" target="_blank" rel="noopener noreferrer sponsored">
+          <span class="num-badge">004</span>
+          <div class="thumb">
+            <img class="cover" src="images/kf-nd-1.jpg" alt="K&amp;F Nano-X TRUE COLOR 가변 ND 필터 67mm" loading="eager">
+          </div>
+          <p class="product-name">K&amp;F 가변 ND 67mm</p>
+          <span class="product-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="product-card" data-no="005" data-keywords="hollyland lark m2 combo wireless microphone 홀리랜드 라크 라크m2 무선마이크 마이크 핀마이크 라발리에 9g 카메라 마이크" href="https://link.coupang.com/a/jLSPFO6n80" target="_blank" rel="noopener noreferrer sponsored">
+          <span class="num-badge">005</span>
+          <div class="thumb">
+            <img class="contain" src="https://thumbnail.coupangcdn.com/thumbnails/remote/490x490ex/image/vendor_inventory/cb92/0cb7443bc649b411cade6844c88a3c94e0aac33720048c1288417a3dae8f.jpg" alt="홀리랜드 라크 M2 콤보 무선마이크" loading="eager">
+          </div>
+          <div class="product-info">
+            <p class="product-name">홀리랜드 라크 M2 콤보 무선마이크</p>
+            <p class="product-desc">9g 초소형 · 10시간 · 카메라/폰 콤보 (로켓배송 155,000원대)</p>
+          </div>
           <span class="product-arrow" aria-hidden="true">↗</span>
         </a>
       </div>
@@ -569,7 +569,7 @@
           else if (!card.hidden) { card.hidden = true; }
         });
         if (empty) empty.hidden = shown > 0;
-        if (meta) meta.textContent = hasQuery ? ('검색 결과 ' + shown + '개') : ('최신 번호순 · 총 ' + total + '개');
+        if (meta) meta.textContent = hasQuery ? ('검색 결과 ' + shown + '개') : ('번호순 · 총 ' + total + '개');
         if (clearBtn) clearBtn.hidden = String(q || '').length === 0;
         if (!skipUrl) syncUrl(q);
       }
