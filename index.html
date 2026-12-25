@@ -209,6 +209,27 @@
       overflow: hidden;
       text-overflow: ellipsis;
     }
+    .product-info {
+      flex: 1 1 auto;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .product-info .product-name {
+      flex: none;
+    }
+    .product-desc {
+      margin: 0;
+      font-size: 11px;
+      font-weight: 500;
+      line-height: 1.35;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
     .product-arrow {
       font-size: 16px;
       font-weight: 600;
@@ -272,6 +293,17 @@
     <main>
       <h2 class="section-title">추천 장비</h2>
       <div class="product-grid">
+        <a class="product-card" href="https://link.coupang.com/a/jLSPFO6n80" target="_blank" rel="noopener noreferrer sponsored">
+          <div class="thumb">
+            <img class="contain" src="https://thumbnail.coupangcdn.com/thumbnails/remote/490x490ex/image/vendor_inventory/cb92/0cb7443bc649b411cade6844c88a3c94e0aac33720048c1288417a3dae8f.jpg" alt="홀리랜드 라크 M2 콤보 무선마이크" loading="eager">
+          </div>
+          <div class="product-info">
+            <p class="product-name">홀리랜드 라크 M2 콤보 무선마이크</p>
+            <p class="product-desc">9g 초소형 · 10시간 · 카메라/폰 콤보 (로켓배송 155,000원대)</p>
+          </div>
+          <span class="product-arrow" aria-hidden="true">↗</span>
+        </a>
+
         <a class="product-card" href="https://link.coupang.com/a/jIrhVA4L2y" target="_blank" rel="noopener noreferrer sponsored">
           <div class="thumb">
             <img class="contain" src="images/t7-shield.jpg" alt="삼성전자 포터블 SSD T7 Shield 2TB 블랙" loading="eager">
