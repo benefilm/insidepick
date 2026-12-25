@@ -1,0 +1,34 @@
+# insidepick — 인사이드픽 번호형 링크페이지
+
+배포 주소: https://benefilm.github.io/insidepick/ (GitHub Pages · `main` 브랜치 루트)
+
+## 번호 규칙 (고정 번호 — 절대 밀리지 않음)
+
+- **가장 오래된 제품 = `001`**, 새 제품은 다음 번호로 하나씩 올린다. 현재 마지막 번호 `005` → **다음 번호 `006`**.
+- 기존 제품 번호는 새 제품이 들어와도 바꾸지 않는다. 영상 대본·댓글에서 번호로 안내하므로 번호가 밀리면 안 된다.
+- 화면 표시 순서는 **최신 번호가 맨 위**(내림차순: `005`, `004`, `003` …).
+- 새 제품 추가 시 `index.html`의 `#productGrid` **맨 위**에 카드를 넣고 아래를 반드시 채운다.
+  - `data-no="006"` — 3자리 고정 번호
+  - `data-keywords="한글·영문 검색어 …"` — 검색창에서 찾을 키워드(제품명·약어·영문명)
+  - `href="https://link.coupang.com/a/…"` 와 `target="_blank" rel="noopener noreferrer sponsored"` — 제휴 링크 그대로 유지
+  - `<span class="num-badge">006</span>` — 카드 왼쪽 번호 배지
+- 제휴 상품이 아닌 일반 안내 링크(Threads·YouTube Shorts·Artlist 안내 CTA)는 번호를 붙이지 않고 상단에 둔다.
+- 하단 제휴 고지 문구는 그대로 유지한다.
+
+## 현재 번호표
+
+| 번호 | 제품 | 링크 |
+|---|---|---|
+| 001 | UGREEN 100W GaN 3포트 고속 충전기 | https://link.coupang.com/a/jDwh8cATtI |
+| 002 | 삼성 T7 Shield 2TB | https://link.coupang.com/a/jIrhVA4L2y |
+| 003 | 스몰리그 VB50 50Wh | https://link.coupang.com/a/jIrDTum4vk |
+| 004 | K&F 가변 ND 67mm | https://link.coupang.com/a/jIrOWFG7xs |
+| 005 | 홀리랜드 라크 M2 콤보 무선마이크 | https://link.coupang.com/a/jLSPFO6n80 |
+
+## 검색
+
+- 목록 위 검색창에서 실시간 필터링.
+- 숫자만(`3`, `03`, `003`, `003번`, `#003`) 입력하면 그 번호와 정확히 일치하는 제품만 표시.
+- 한글·영문 키워드(`라크`, `필터`, `마이크`, `SSD`, `T7` 등)는 제품명·설명·`data-keywords`·이미지 alt에서 부분 일치.
+- 결과 없음: `일치하는 제품이 없습니다.`
+- URL 지원: `?q=003`, `#q=003`, `#003` (검색어를 입력하면 주소의 `q`도 함께 갱신).
