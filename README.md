@@ -4,16 +4,16 @@
 
 ## 번호 규칙 (고정 번호 — 절대 밀리지 않음)
 
-- **가장 오래된 제품 = `001`**, 새 제품은 다음 번호로 하나씩 올린다. 현재 마지막 번호 `006` → **다음 번호 `007`**.
+- **가장 오래된 제품 = `001`**, 새 제품은 다음 번호로 하나씩 올린다. 현재 마지막 번호 `007` → **다음 번호 `008`**.
 - 기존 제품 번호는 새 제품이 들어와도 바꾸지 않는다. 영상 대본·댓글에서 번호로 안내하므로 번호가 밀리면 안 된다.
-- 화면 표시 순서는 **번호가 1번부터 올라가는 오름차순**(`001`, `002`, `003` … `006`). 맨 위 `001` · 맨 아래가 가장 최신 번호.
+- 화면 표시 순서는 **번호가 1번부터 올라가는 오름차순**(`001`, `002`, `003` … `007`). 맨 위 `001` · 맨 아래가 가장 최신 번호.
 - 새 제품 추가 시 `index.html`의 `#productGrid` **맨 아래**에 카드를 넣고 아래를 반드시 채운다.
-  - `data-no="007"` — 3자리 고정 번호
+  - `data-no="008"` — 3자리 고정 번호
   - `data-keywords="한글·영문 검색어 …"` — 검색창에서 찾을 키워드(제품명·약어·영문명)
-  - `href="https://link.coupang.com/a/…"` 와 `target="_blank" rel="noopener noreferrer sponsored"` — 제휴 링크 그대로 유지
-  - `<span class="num-badge">007</span>` — 카드 왼쪽 번호 배지
-- 제휴 상품이 아닌 일반 안내 링크(Threads·YouTube Shorts·Artlist 안내 CTA)는 번호를 붙이지 않고 상단에 둔다.
-- 하단 제휴 고지 문구는 그대로 유지한다.
+  - `href="https://link.coupang.com/a/…"`(쿠팡) 또는 인스타360 공식 제휴 링크(`https://store.insta360.com/kr/product/…?utm_source=AffiliateCenter&utm_medium=copylink&utm_term=INRYDDW`) 와 `target="_blank" rel="noopener noreferrer sponsored"` — 제휴 링크 그대로 유지
+  - `<span class="num-badge">008</span>` — 카드 왼쪽 번호 배지
+- 제휴 상품이 아닌 일반 안내 링크(Threads·YouTube Shorts·Artlist 안내 CTA·Dehancer 10% 할인 코드 `BENEFILM`)는 번호를 붙이지 않고 상단에 둔다.
+- 하단 제휴 고지 문구(쿠팡 파트너스, Artlist, Insta360, Dehancer)는 그대로 유지한다.
 
 ## 현재 번호표
 
@@ -25,6 +25,7 @@
 | 004 | K&F 가변 ND 67mm | https://link.coupang.com/a/jIrOWFG7xs |
 | 005 | 홀리랜드 라크 M2 콤보 무선마이크 | https://link.coupang.com/a/jLSPFO6n80 |
 | 006 | 아마란 에이스 25c 포켓 LED | https://link.coupang.com/a/jPdH6K2o0G |
+| 007 | Insta360 Ace Pro 2 (공식 스토어 제휴 `INRYDDW`) | https://store.insta360.com/kr/product/ace-pro-2?utm_source=AffiliateCenter&utm_medium=copylink&utm_term=INRYDDW |
 
 ## 검색
 

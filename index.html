@@ -143,6 +143,30 @@
       font-weight: 600;
       flex: 0 0 auto;
     }
+    /* Software discount code button (Dehancer) — no number */
+    .guide-btn.dehancer {
+      margin-top: -12px;
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--line);
+    }
+    .guide-btn.dehancer:active {
+      background: #eef0f2;
+    }
+    .guide-btn.dehancer .guide-sub {
+      color: var(--muted);
+    }
+    .guide-note {
+      margin: -14px 0 24px;
+      text-align: center;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+    .guide-note a {
+      color: var(--muted);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
     /* Section header */
     .section-head {
       display: flex;
@@ -408,10 +432,20 @@
       <span class="guide-arrow" aria-hidden="true">↗</span>
     </a>
 
+    <!-- 소프트웨어 할인 코드 — 상품 번호 없음 -->
+    <a class="guide-btn dehancer" href="https://www.dehancer.com/" target="_blank" rel="noopener noreferrer sponsored">
+      <div class="guide-text">
+        <span class="guide-title">Dehancer 10% 할인 · 코드 BENEFILM</span>
+        <span class="guide-sub">필름 룩 플러그인 · 결제 시 코드 입력 (다빈치 리졸브·파이널컷)</span>
+      </div>
+      <span class="guide-arrow" aria-hidden="true">↗</span>
+    </a>
+    <p class="guide-note"><a href="https://www.youtube.com/watch?v=mU60dXPVLr0" target="_blank" rel="noopener noreferrer">▶ Dehancer Pro 사용방법 영상 보기</a></p>
+
     <main>
       <div class="section-head">
         <h2 class="section-title" id="gear-title">추천 장비</h2>
-        <span class="section-meta" id="resultMeta" aria-live="polite">번호순 · 총 6개</span>
+        <span class="section-meta" id="resultMeta" aria-live="polite">번호순 · 총 7개</span>
       </div>
 
       <div class="search-box" role="search">
@@ -429,9 +463,9 @@
 
       <!--
         번호 규칙 (고정 번호 — 절대 밀리지 않음)
-        · 가장 오래된 제품 = 001, 새 제품은 다음 번호로 올린다 (현재 마지막 006 → 다음 007).
+        · 가장 오래된 제품 = 001, 새 제품은 다음 번호로 올린다 (현재 마지막 007 → 다음 008).
         · 화면에는 번호가 1번부터 올라가도록 오름차순(001, 002, 003 ...)으로 둔다.
-        · 새 제품 카드: product-grid 맨 아래에 넣고, data-no="007" / data-keywords="한글·영문 검색어"를 반드시 적는다.
+        · 새 제품 카드: product-grid 맨 아래에 넣고, data-no="008" / data-keywords="한글·영문 검색어"를 반드시 적는다.
         · 제휴 상품 링크(href)와 푸터의 제휴 고지는 그대로 둔다.
       -->
       <div class="product-grid" id="productGrid">
@@ -494,13 +528,25 @@
           </div>
           <span class="product-arrow" aria-hidden="true">↗</span>
         </a>
+
+        <a class="product-card" data-no="007" data-keywords="insta360 인스타360 ace pro 2 에이스프로2 에이스 프로 2 액션캠 공식스토어 007" href="https://store.insta360.com/kr/product/ace-pro-2?utm_source=AffiliateCenter&amp;utm_medium=copylink&amp;utm_term=INRYDDW" target="_blank" rel="noopener noreferrer sponsored">
+          <span class="num-badge">007</span>
+          <div class="thumb">
+            <img class="contain" src="images/insta360-ace-pro-2.jpg" alt="Insta360 Ace Pro 2 (인스타360 에이스프로2)" loading="eager">
+          </div>
+          <div class="product-info">
+            <p class="product-name">Insta360 Ace Pro 2</p>
+            <p class="product-desc">8K AI 액션캠 · 라이카 공동 엔지니어링 (공식 스토어)</p>
+          </div>
+          <span class="product-arrow" aria-hidden="true">↗</span>
+        </a>
       </div>
 
       <p class="empty" id="emptyState" hidden>일치하는 제품이 없습니다.</p>
     </main>
 
     <footer>
-      <p class="disclosure">이 페이지에는 쿠팡 파트너스 및 Artlist 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
+      <p class="disclosure">이 페이지에는 쿠팡 파트너스, Artlist, Insta360 및 Dehancer 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
       <p class="copy">© 인사이드픽</p>
     </footer>
   </div>
