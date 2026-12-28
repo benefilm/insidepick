@@ -1,0 +1,1 @@
+(function(){document.querySelectorAll('[data-copy-code]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copyCode);const t=b.textContent;b.textContent='복사 완료';setTimeout(()=>b.textContent=t,1500)}catch{const t=document.createElement('textarea');t.value=b.dataset.copyCode;t.readOnly=true;b.after(t);t.select()}}))})();

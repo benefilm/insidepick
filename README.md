@@ -12,7 +12,7 @@
   - `data-keywords="한글·영문 검색어 …"` — 검색창에서 찾을 키워드(제품명·약어·영문명)
   - `href="https://link.coupang.com/a/…"`(쿠팡) 또는 인스타360 공식 제휴 링크(`https://store.insta360.com/kr/product/…?utm_source=AffiliateCenter&utm_medium=copylink&utm_term=INRYDDW`) 와 `target="_blank" rel="noopener noreferrer sponsored"` — 제휴 링크 그대로 유지
   - `<span class="num-badge">008</span>` — 카드 왼쪽 번호 배지
-- 제휴 상품이 아닌 일반 안내 링크(Threads·YouTube Shorts·Artlist 안내 CTA·Dehancer 10% 할인 코드 `BENEFILM`)는 번호를 붙이지 않고 상단에 둔다.
+- Threads·YouTube Shorts 링크는 상단에 유지하고, 브랜드 구매 혜택(Insta360, 제작 소프트웨어)과 Dehancer 코드·리뷰는 상품 그리드 하단에 둔다. 상품 번호는 부여하지 않는다.
 - 하단 제휴 고지 문구(쿠팡 파트너스, Artlist, Insta360, Dehancer)는 그대로 유지한다.
 
 ## 현재 번호표
@@ -34,3 +34,9 @@
 - 한글·영문 키워드(`라크`, `필터`, `마이크`, `SSD`, `T7` 등)는 제품명·설명·`data-keywords`·이미지 alt에서 부분 일치.
 - 결과 없음: `일치하는 제품이 없습니다.`
 - URL 지원: `?q=003`, `#q=003`, `#003` (검색어를 입력하면 주소의 `q`도 함께 갱신).
+
+## 통합 혜택 페이지
+- `insta360.html`: 25개 공식 Insta360 제휴 URL을 유지한다.
+- `software.html`: Artlist·Motion Array 개인/Business와 Dehancer 코드. 기존 Artlist 계산기는 공개 원본으로 연결하며 검증된 UTM을 전달한다.
+- `external-browser.js`: 인앱 브라우저에서 외부 브라우저 우선, 링크 복사와 현재 브라우저 선택 제공. 일반 브라우저에서는 원래 링크 그대로.
+- `tracking.js`: 허용된 채널 UTM 및 Artlist ID만 처리. 쿠팡 및 Insta360 원본 제휴 URL을 변경하지 않는다.
