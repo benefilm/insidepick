@@ -28,8 +28,8 @@ nav a:hover{color:#171719}
 .gear-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:30px 0 10px}
 .gear-top h2{margin:0}
 .result-meta{margin:0;font-size:13px;font-weight:650;color:#73737b;letter-spacing:.01em;white-space:nowrap}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;margin:0 -2px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:2px 2px 10px;margin:0 -2px}
+@media(max-width:640px){.chips{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}}
 .chip{flex:0 0 auto;border:1px solid #ddd4c4;background:#fff;color:#424247;border-radius:99px;padding:9px 14px;font:650 14px/1.2 system-ui,-apple-system,sans-serif;cursor:pointer;white-space:nowrap;-webkit-tap-highlight-color:transparent}
 .chip .cnt{font-weight:600;opacity:.55;margin-left:4px;font-variant-numeric:tabular-nums}
 .chip.is-active{background:#171719;border-color:#171719;color:#fff}
@@ -73,6 +73,7 @@ nav a:hover{color:#171719}
 footer{border-top:1px solid #e3dac9}
 footer .copy{margin:0;font-size:12px;color:#73737b}
 @media(max-width:560px){
+  nav{grid-template-columns:repeat(2,minmax(0,1fr))}
   main{padding:16px 14px 44px}
   .gear-top{margin:24px 0 8px;flex-wrap:wrap}
   .cat-head h2{font-size:18px}
